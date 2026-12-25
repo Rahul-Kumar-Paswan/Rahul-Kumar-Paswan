@@ -56,6 +56,8 @@
 ###
 
 <div align="left">
+  <img src="https://skillicons.dev/icons?i=openshift" height="30" alt="OpenShift" />
+<img width="12" />
   <img src="https://skillicons.dev/icons?i=aws" height="30" alt="amazonwebservices logo"  />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=azure" height="30" alt="azure logo"  />
